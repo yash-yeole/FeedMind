@@ -33,3 +33,10 @@ Thumbs.db
 
 #files
 README.md
+
+# Local Claude settings
+.claude/settings.local.json
+
+# Local project reference documents
+/FeedMind_Project_Master.md
+/FeedMind_Project_Master-1.md
